@@ -210,3 +210,17 @@ window.onload = function() {
     let m = document.getElementById("matches");
     if(m && localStorage.getItem("matches")) m.innerHTML = localStorage.getItem("matches");
 };
+document.addEventListener("DOMContentLoaded", function() {
+    load();
+
+    let t = document.getElementById("table");
+    if (t && localStorage.getItem("table")) t.innerHTML = localStorage.getItem("table");
+
+    let s = document.getElementById("stats");
+    if (s && localStorage.getItem("stats")) s.innerHTML = localStorage.getItem("stats");
+
+    let m = document.getElementById("matches");
+    if (m && localStorage.getItem("matches")) m.innerHTML = localStorage.getItem("matches");
+
+    if (m) m.contentEditable = admin; // только админ может редактировать матчи
+});
